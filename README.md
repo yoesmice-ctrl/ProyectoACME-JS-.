@@ -1,2 +1,0 @@
-# ProyectoACME-JS-.
-JavaScript - ACME.

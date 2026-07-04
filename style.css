@@ -1,0 +1,165 @@
+/* ===========================
+RESET
+=========================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+/* ===========================
+BODY
+=========================== */
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#EEF2F7;
+
+    min-height:100vh;
+
+}
+
+/* ===========================
+CONTENEDOR
+=========================== */
+
+.container{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+    padding:20px;
+
+}
+
+/* ===========================
+TARJETA LOGIN
+=========================== */
+
+.login{
+
+    width:100%;
+
+    max-width:420px;
+
+}
+
+/* ===========================
+   LOGIN
+=========================== */
+
+.login-card{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:12px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+}
+
+.login-card h1{
+
+    text-align:center;
+
+    color:#1E3A8A;
+
+    margin-bottom:10px;
+
+}
+
+.login-card p{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    color:#666;
+
+}
+
+form{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+label{
+
+    margin-top:15px;
+
+    margin-bottom:5px;
+
+    font-weight:bold;
+
+}
+
+input{
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+}
+
+button{
+
+    margin-top:25px;
+
+    padding:12px;
+
+    background:#2563EB;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+button:hover{
+
+    background:#1D4ED8;
+
+}
+
+.register{
+
+    margin-top:20px;
+
+    text-align:center;
+
+}
+
+.register a{
+
+    text-decoration:none;
+
+    color:#2563EB;
+
+    font-weight:bold;
+
+}
